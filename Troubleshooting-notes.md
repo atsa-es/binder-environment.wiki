@@ -1,6 +1,6 @@
 Though [Jupytext docs](https://jupytext.readthedocs.io/en/latest/) got me started, there was still a full day of suffering to get this to work.
 
-Key Point: **Once you get your image built from the environment repo, do not touch that repo. Otherwise Binder will rebuild the whole and that takes many tries (when it fails inexplicably) and even when all is good it takes 30-40min.**
+Key Point: **Once you get your image built from the environment repo, do not touch that repo even just the Readme.md. Otherwise Binder will rebuild the whole image and that takes many tries (when it fails inexplicably) and even when all is good it takes 30-40min.**
 
 * I didn't understand how `requirements.txt` worked re using the Microsoft R time machine and that the date you used would set the date for all the packages that are downloaded from the archive.
 * I thought that I couldn't install R 4.0. That's not true. The hanging was from the atsalibrary packages not R 4.0.
