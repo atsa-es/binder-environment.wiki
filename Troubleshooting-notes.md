@@ -1,4 +1,4 @@
-There was a full day of suffering to get this to work.
+Though [Jupytext docs](https://jupytext.readthedocs.io/en/latest/) got me started, there was still a full day of suffering to get this to work.
 
 * I didn't understand how `requirements.txt` worked re using the Microsoft R time machine and that the date you used would set the date for all the packages that are downloaded from the archive.
 * I thought that I couldn't install R 4.0. That's not true. The hanging was from the atsalibrary packages not R 4.0.
